@@ -6,79 +6,61 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
   integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-  <title>TinDog</title>
-  <style>
-     body {
-      font-family: var(--bs-font-sans-serif);
-      background-color: #070816;
-      color: white;
-    }
-    h1, h2, h3 {
-  font-weight: 600;
-}
-p, .lead {
-  font-weight: 400;
-}
-
-    header {
-      height: 60vh;              
-      min-height: 380px;         
-      max-height: 650px;         
-
-      background-image:
-        linear-gradient(
-          rgba(7, 8, 22, 0.6),
-          rgba(7, 8, 22, 0.9)
-        ),
-        url("fondo.png");
-
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
-
-      display: flex;
-  flex-direction: column;
-  justify-content: center;   
-  align-items: center;       
-
-  text-align: center;  
-    }
-    .title1{
-      align-items: center;
-      justify-content: center;
-    }
-
-    header h1 {
-      font-size: clamp(2.2rem, 5vw, 3.5rem);
-      font-weight: 700;
-      margin-bottom: 0.5rem;
-    }
-
-    header p {
-      font-size: clamp(1.1rem, 3vw, 1.4rem);
-      opacity: 0.85;
-    }
-    .background{
-  background: linear-gradient(
-    180deg,
-    #070816,
-    #0b0f2a
-  );
-    }
-    :root {
-  --bs-font-sans-serif: "Source Sans 3", system-ui, -apple-system, ...;
-}
-  </style>
+  <link rel="stylesheet" href="style.css">
+  <title>Fondo Tech</title>
+  
 </head>
 <body>
-     <header>
+  <div class="px-3 py-2 text-bg-dark border-bottom encabezado sticky-top"> 
+    <div class="container">
+       <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start ">
+         
+           <h2 class="d-flex align-items-center my-2 my-lg-0 me-lg-auto text-white text-decoration-none">Andres Martin</h2>
+          
+          <ul class="nav col-12 col-lg-auto my-2 justify-content-center my-md-0 text-small"> 
+            <li> 
+            <a href="#home" class="nav-link text-secondary">
+             <i class="fa-solid fa-house"></i>
+            Home
+            </a>
+ </li> 
+ <li> 
+  <a href="#about" class="nav-link text-white"> 
+    <i class="fa-solid fa-user"></i>
+    About
+  </a>
+ </li> 
+ <li> 
+  <a href="#work" class="nav-link text-white"> 
+    <i class="fa-solid fa-briefcase"></i>
+    work
+  </a> 
+  </li>
+  <li> <a href="#projects" class="nav-link text-white"> 
+    <i class="fa-solid fa-folder"></i>
+projects
+</a> </li> 
+<li> 
+  <a href="#skills" class="nav-link text-white"> 
+  <i class="fa-solid fa-brain"></i>
+skills
+</a> 
+</li> 
+</ul> 
+</div> 
+</div> 
+</div>
+     <header id="home">
+      
     <h1 class="title1">Hi, I'm Andrés</h1>
     <p>I am a programer</p>
   </header>
-    <div class="background">
+    
    <section id="testimonials" class="py-5 text-center">
   <div class="container">
     <img src="profile.png"
@@ -91,9 +73,9 @@ p, .lead {
     </h2>
 
     
-    <p class="text-muted">Andres</p>
+    <p class="text-muted"></p>
     <hr/>
-    <h1>SKILLS</h1>
+    <h1 id="about">ABOUT ME</h1>
 <div class="row featurette"> 
   <div class="col-md-7">
     
@@ -129,24 +111,208 @@ p, .lead {
   
     </div>
 
-<div class="px-4 py-5 my-5 text-center text-white"> 
-  
-   <h1 class="display-5 fw-bold text-white">Get in Touch</h1> 
-   <div class="col-lg-6 mx-auto"> 
-    <p class="lead mb-4">Do you love investing in crypto? Do you enjoy playing video games? Let’s talk — we can code while we play.
-
-    </p> 
-    <div class="d-grid gap-2 d-sm-flex justify-content-sm-center"> 
-      <button type="button" class="btn btn-primary btn-lg px-4 gap-3">contact me</button> 
+    <div class="container col-xxl-8 px-4 py-5">
+      <h1 id="work">Work Experience</h1>
       
-    </div>
-   </div>
-   </div>
+       <div class="row flex-lg-row-reverse align-items-center g-5 py-5"> 
+        <div class="col-10 col-sm-8 col-lg-6"> 
+          <img
+  src="./public/engineer.png"
+  alt="engineer working"
+  class="featurette-image img-fluid mx-auto"
+  width="500"
+  height="500"
+/>
+        </div> 
+        <div class="col-lg-6">
+           <h3 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">Project Engineer</h3>
+           <h4>IST INTERNACIONAL SAS</h4>
+      <h4>March, 2021-October 2024</h4>
+            <p style="text-align:justify">As a Project Engineer at IST Internacional, I worked on the development, programming, and commissioning of 
+              industrial safety systems including ESD, BMS, and Fire & Gas panels. I was responsible for reviewing and correcting technical 
+              drawings, supporting plant start-up processes, and ensuring the reliable operation of critical control systems using tools such 
+              as SILworX, ELOP II, and Control Maestro. I also performed preventive and corrective maintenance, participated in loop testing and 
+              system validation, and managed technical documentation and reporting for major industrial clients such as Ecopetrol, Yara,
+              Essentia, and Brinsa. This experience strengthened my ability to collaborate with multidisciplinary teams, solve complex technical 
+              problems, and deliver high-quality engineering solutions in industrial environments.</p>
+             
+          </div> 
+        </div>
+       </div>
+    <hr/>
+ <div class="projects-section" id="projects">
+ 
+<h1 class="projects-title">Check out my projects</h1>
+
+</div>
+
+
+
+  <div id="projectCarousel" class="carousel slide" data-bs-ride="carousel">
+
+<div class="carousel-inner">
+
+<!-- PROYECTO 1 -->
+<div class="carousel-item active">
+<div class="project-card">
+<div class="project-hero">
+
+<video autoplay muted loop playsinline>
+<source src="./video/cocktail-demo.mp4" type="video/mp4">
+</video>
+
+<div class="project-overlay">
+<h3>Cocktail Finder</h3>
+<a href="https://use-of-public-apis.onrender.com" class="cta-btn">View Project <span class="cta-arrow">→</span></a>
+</div>
+
+</div>
+</div>
+</div>
+
+<!-- PROYECTO 2 -->
+<div class="carousel-item">
+<div class="project-card">
+<div class="project-hero">
+
+<img src="programmer.png" class="img-fluid">
+
+<div class="project-overlay">
+<h3>IoT Monitoring</h3>
+<a href="#" class="cta-btn">View Project <span class="cta-arrow">→</span></a>
+</div>
+
+</div>
+</div>
+</div>
+
+<!-- PROYECTO 3 -->
+<div class="carousel-item">
+<div class="project-card">
+<div class="project-hero">
+
+<img src="free.png" class="img-fluid">
+
+<div class="project-overlay">
+<h3>Data Science App</h3>
+<a href="#" class="cta-btn">View Project <span class="cta-arrow">→</span></a>
+</div>
+
+</div>
+</div>
+</div>
+
+</div> <!-- carousel-inner -->
+
+<button class="carousel-control-prev" type="button" data-bs-target="#projectCarousel" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+
+<button class="carousel-control-next" type="button" data-bs-target="#projectCarousel" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+
+</div>
+ 
+
 
   </section>
 
+  <div class="container px-4 py-5" id="icon-grid"> 
+    <h2 id = "skills" class="pb-2 border-bottom">TECHNICAL SKILLS</h2> 
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-5"> 
+      <div class="col d-flex align-items-start"> 
+         <div class="col-md-3"> 
+            <i class="bi bi-code-slash fs-1"></i>
+        </div> 
+          <div> 
+            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Fullstack Development</h3> 
+            
+          </div>
+        </div> 
+      <div class="col d-flex align-items-start"> 
+         <div class="col-md-3"> 
+            <i class="bi bi-code-slash fs-1"></i>
+        </div> 
+          <div> 
+            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">React</h3> 
+            
+          </div>
+        </div>   
+        <div class="col d-flex align-items-start"> 
+           <div class="col-md-3"> 
+      <i class="bi bi-bar-chart-line fs-1"></i>
+      </div>  
+          <div> 
+            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Data Science</h3> 
+            
+          </div> 
+        </div> 
+        <div class="col d-flex align-items-start">
+           <div class="col-md-3"> 
+            <i class="bi bi-cpu fs-1"></i>
+            </div> 
+          <div> 
+            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">PLC Programming</h3>
+              
+            </div> 
+          </div> 
+          <div class="col d-flex align-items-start"> 
+            <div class="col-md-3"> 
+            <i class="bi bi-calculator fs-1"></i>
+            </div> 
+            <div>
+               <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Mathematics</h3> 
+               
+            </div>
+          </div>
+          <div class="col d-flex align-items-start"> 
+              <div class="col-md-3"> 
+                <i class="bi bi-cloud fs-1"></i>
+            </div> 
+            <div> 
+              <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">AWS</h3>
+              </div> 
+            </div> 
+          <div class="col d-flex align-items-start"> 
+              <div class="col-md-3"> 
+                <i class="bi bi-terminal fs-1"></i>
+            </div> 
+            <div> 
+              <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Python</h3>
+              </div> 
+            </div> 
+            
+           
+              </div> </div>
 
- 
+<footer class="footer text-center py-5 border-top">
+
+  <ul class="contact-list justify-content-center">
+
+    <li>
+      <a href="mailto:acmartinn94@gmail.com">
+        <i class="fas fa-envelope text-primary fs-4"></i>
+      </a>
+    </li>
+
+    <li>
+      <a href="https://www.linkedin.com/in/acmartinn94" target="_blank">
+        <i class="fab fa-linkedin text-primary fs-4"></i>
+      </a>
+    </li>
+
+    <li>
+      <a href="https://github.com/acmartinn94" target="_blank">
+        <i class="fab fa-github text-primary fs-4"></i>
+      </a>
+    </li>
+
+  </ul>
+
+  <p class="text-white mt-3">© 2026</p>
+
+</footer>
 
  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
   integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
